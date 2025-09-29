@@ -1,0 +1,32 @@
+# Fichiiers de compilation LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+
+#Fichiers temporaires 
+cat > .gitignore << EOF
+# Fichiiers de compilation LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+
+#Fichiers temporaires 
+*.backup
+*.bak
+*~
+
+# Dossiers temporaires
+temp/
+_output/
