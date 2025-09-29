@@ -30,3 +30,4 @@ cat > .gitignore << EOF
 # Dossiers temporaires
 temp/
 _output/
+output/
